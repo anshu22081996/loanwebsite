@@ -1,0 +1,762 @@
+.loanbridge-sticky-contact {
+  bottom: 22px;
+  display: flex;
+  gap: 10px;
+  position: fixed;
+  right: 22px;
+  z-index: 999;
+}
+
+.loanbridge-sticky-contact a {
+  align-items: center;
+  border-radius: 50%;
+  box-shadow: 0 12px 30px rgba(6, 21, 37, 0.2);
+  display: inline-flex;
+  font-weight: 800;
+  height: 54px;
+  justify-content: center;
+  line-height: 1;
+  width: 54px;
+}
+
+.loanbridge-sticky-contact .whatsapp {
+  background: #18a85f;
+  color: #ffffff;
+}
+
+.loanbridge-sticky-contact .call {
+  background: #ffffff;
+  color: var(--loanlift-primary-bg);
+}
+
+.demo2-template-page .demo2-main-menu-list {
+  column-gap: 32px;
+}
+
+.demo2-template-page .demo2-main-menu-list li {
+  column-gap: 0;
+}
+
+.demo2-template-page .demo2-main-menu-list li a {
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.demo2-template-page .demo2-main-menu-list li a:hover {
+  color: var(--loanlift-primary);
+}
+
+.demo2-template-page .main-menu-logo a {
+  background: transparent;
+}
+
+.demo2-template-page .main-menu-logo img {
+  object-fit: contain;
+  padding: 8px 12px;
+}
+
+.demo2-template-page .banner-one .btn-primary,
+.demo2-template-page .cta-one .btn-secondary,
+.demo2-template-page .demo2-main-menu-right .btn-primary {
+  text-decoration: none;
+}
+
+.demo2-template-page
+  .banner-one-slider:not(.slick-initialized)
+  .banner-one-slider-item {
+  display: none;
+}
+
+.demo2-template-page
+  .banner-one-slider:not(.slick-initialized)
+  .demo2-hero-first-slide {
+  display: block;
+}
+
+.demo2-template-page
+  .banner-one-slider:not(.slick-initialized)
+  .demo2-hero-first-slide
+  .fade-left {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.demo2-template-page
+  .banner-one-slider:not(.slick-initialized)
+  .demo2-hero-first-slide
+  .banner-one-slider-item-image {
+  transform: scale(1.08);
+}
+
+.demo2-template-page .banner-one-slider-item-image {
+  background: #061525;
+}
+
+.demo2-services-intro {
+  color: var(--loanlift-text-gray);
+  margin: 8px auto 30px;
+  max-width: 720px;
+}
+
+.demo2-template-page .service-one-info p {
+  max-width: 520px;
+}
+
+.demo2-about-section {
+  padding: 110px 0;
+}
+
+.demo2-about-image {
+  border-radius: 8px;
+  height: 525px !important;
+  overflow: hidden;
+}
+
+.demo2-about-image img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.demo2-about-info p {
+  color: var(--loanlift-text-gray);
+  font-size: 18px;
+  line-height: 1.72;
+  margin-bottom: 18px;
+}
+
+.demo2-about-info p:last-child {
+  margin-bottom: 0;
+}
+
+.demo2-why-choose .heading-box {
+  margin-bottom: 28px;
+}
+
+.demo2-why-image {
+  margin-bottom: 28px;
+}
+
+.demo2-why-image img {
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  width: 100%;
+}
+
+.demo2-why-list {
+  row-gap: 24px;
+}
+
+.demo2-why-choose .why-choose-one-box {
+  height: 100%;
+}
+
+.demo2-why-choose .why-choose-one-box p {
+  margin-bottom: 0;
+}
+
+.demo2-counter-box li p {
+  text-transform: none;
+}
+
+.demo2-partner-section {
+  background: #ffffff;
+  border-bottom: 1px solid #edf1f6;
+  border-top: 1px solid #edf1f6;
+  overflow: hidden;
+  padding: 76px 0;
+}
+
+.demo2-partner-heading {
+  margin-bottom: 28px;
+}
+
+.demo2-partner-heading .heading-title {
+  font-size: 38px;
+}
+
+.demo2-partner-slider:not(.slick-initialized) {
+  display: flex;
+  gap: 16px;
+  overflow: hidden;
+}
+
+.demo2-template-page .demo2-partner-logo {
+  align-items: center;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfcfe 100%);
+  border: 1px solid rgba(6, 21, 37, 0.1);
+  border-radius: 8px;
+  box-shadow: 0 12px 26px rgba(6, 21, 37, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 104px;
+  justify-content: center;
+  margin: 0 8px;
+  padding: 12px 16px;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.demo2-template-page .demo2-partner-logo:hover {
+  border-color: rgba(6, 21, 37, 0.18);
+  box-shadow: 0 16px 34px rgba(6, 21, 37, 0.09);
+  transform: translateY(-2px);
+}
+
+.demo2-template-page .demo2-partner-logo img {
+  display: block;
+  height: 46px;
+  max-width: 150px;
+  object-fit: contain;
+  width: auto;
+}
+
+.demo2-template-page .demo2-partner-logo span {
+  color: #061525;
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.15;
+  max-width: 150px;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.demo2-founder-section {
+  background: #f7f9fc;
+  padding: 110px 0;
+}
+
+.demo2-founder-intro {
+  color: var(--loanlift-text-gray);
+  margin: 8px auto 34px;
+  max-width: 860px;
+}
+
+.demo2-founder-profile {
+  align-items: stretch;
+  background: #ffffff;
+  border: 1px solid #e7ecf3;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: minmax(260px, 0.42fr) minmax(0, 1fr);
+  margin-top: 28px;
+  overflow: hidden;
+}
+
+.demo2-founder-profile-reverse {
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.42fr);
+}
+
+.demo2-founder-profile-reverse .demo2-founder-profile-image {
+  order: 2;
+}
+
+.demo2-founder-profile-reverse .demo2-founder-profile-content {
+  order: 1;
+}
+
+.demo2-founder-profile-image {
+  background: #e9eef5;
+  min-height: 420px;
+}
+
+.demo2-founder-profile-image img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  width: 100%;
+}
+
+.demo2-founder-profile-content {
+  align-self: center;
+  padding: 46px;
+}
+
+.demo2-founder-profile-content > span {
+  color: var(--loanlift-primary);
+  display: inline-block;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.demo2-founder-profile-content h3 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.demo2-founder-profile-content p {
+  color: var(--loanlift-text-gray);
+  font-size: 17px;
+  line-height: 1.72;
+  margin-bottom: 14px;
+}
+
+.demo2-founder-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.demo2-founder-highlights span {
+  background: var(--loanlift-secondary-bg);
+  border-radius: 999px;
+  color: var(--loanlift-text-black);
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  padding: 10px 14px;
+}
+
+.demo2-founder-legacy {
+  align-items: center;
+  background: var(--loanlift-primary-bg);
+  border-radius: 8px;
+  display: grid;
+  gap: 30px;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  margin-top: 28px;
+  padding: 34px;
+}
+
+.demo2-founder-legacy h3 {
+  margin-bottom: 12px;
+}
+
+.demo2-founder-legacy h3,
+.demo2-founder-legacy p,
+.demo2-founder-legacy blockquote {
+  color: #ffffff;
+}
+
+.demo2-founder-legacy p {
+  line-height: 1.68;
+  margin-bottom: 0;
+}
+
+.demo2-founder-legacy blockquote {
+  border-left: 4px solid var(--loanlift-primary);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.45;
+  margin: 0;
+  padding-left: 22px;
+}
+
+.demo2-testimonial-section {
+  background: var(--loanlift-secondary-bg);
+  padding: 110px 0;
+}
+
+.demo2-testimonial-heading {
+  margin-bottom: 14px;
+}
+
+.demo2-testimonial-card {
+  background: #ffffff;
+  border: 1px solid #e3eaf2;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0;
+  min-height: 330px;
+  padding: 30px;
+  width: 100%;
+}
+
+.demo2-testimonial-carousel {
+  margin: 0;
+}
+
+.demo2-testimonial-slide {
+  display: block !important;
+  height: auto;
+  padding: 0;
+}
+
+.demo2-testimonial-page {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.demo2-testimonial-carousel .slick-track {
+  display: flex;
+}
+
+.demo2-testimonial-carousel .slick-slide {
+  height: auto;
+}
+
+.demo2-testimonial-carousel .slick-slide > div {
+  height: 100%;
+}
+
+.demo2-testimonial-card-top {
+  align-items: center;
+  display: flex;
+  margin-bottom: 22px;
+}
+
+.demo2-testimonial-card-top span {
+  background: var(--loanlift-secondary-bg);
+  border-radius: 999px;
+  color: var(--loanlift-primary-bg);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.2;
+  padding: 9px 12px;
+}
+
+.demo2-testimonial-card blockquote {
+  color: var(--loanlift-text-black);
+  flex: 1;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.55;
+  margin: 0 0 24px;
+}
+
+.demo2-testimonial-card blockquote i {
+  color: var(--loanlift-primary-bg);
+  display: inline-block;
+  font-size: 24px;
+  line-height: 1;
+  margin-right: 10px;
+  transform: translateY(3px);
+}
+
+.demo2-testimonial-card figcaption {
+  border-top: 1px solid rgba(6, 21, 37, 0.1);
+  display: grid;
+  gap: 4px;
+  padding-top: 18px;
+}
+
+.demo2-testimonial-card figcaption strong {
+  color: var(--loanlift-text-black);
+}
+
+.demo2-testimonial-card figcaption span {
+  color: var(--loanlift-text-gray);
+  font-size: 14px;
+}
+
+.demo2-testimonial-carousel .slick-dots {
+  align-items: center;
+  display: flex !important;
+  gap: 10px;
+  justify-content: center;
+  margin: 30px 0 0;
+  padding: 0;
+  position: static;
+  width: 100%;
+}
+
+.demo2-testimonial-carousel .slick-dots li {
+  display: inline-flex;
+  height: auto;
+  line-height: 0;
+  list-style: none;
+  margin: 0;
+  width: auto;
+}
+
+.demo2-testimonial-carousel .slick-dots button {
+  background: #aeb8c6;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0;
+  height: 10px;
+  padding: 0;
+  transition: all 0.3s ease;
+  width: 10px;
+}
+
+.demo2-testimonial-carousel .slick-dots .slick-active button {
+  background: var(--loanlift-primary-bg);
+  width: 28px;
+}
+
+.demo2-contact-section {
+  background: #ffffff;
+  padding: 110px 0;
+}
+
+.demo2-contact-copy h2 {
+  font-size: 44px;
+  line-height: 1.16;
+  margin: 10px 0 18px;
+}
+
+.demo2-contact-copy p {
+  color: var(--loanlift-text-gray);
+  font-size: 18px;
+  line-height: 1.72;
+}
+
+.demo2-contact-copy ul {
+  display: grid;
+  gap: 16px;
+  margin: 28px 0 0;
+  padding: 0;
+}
+
+.demo2-contact-copy li {
+  align-items: flex-start;
+  color: var(--loanlift-text-black);
+  display: flex;
+  gap: 12px;
+  line-height: 1.5;
+}
+
+.demo2-contact-copy li i {
+  color: var(--loanlift-primary);
+  flex-shrink: 0;
+  font-size: 22px;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.demo2-contact-copy a {
+  color: inherit;
+}
+
+.demo2-contact-form {
+  background: var(--loanlift-secondary-bg);
+  border-radius: 8px;
+  padding: 34px;
+}
+
+.demo2-form-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.demo2-contact-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.demo2-contact-form label span {
+  color: var(--loanlift-text-black);
+  font-weight: 700;
+}
+
+.demo2-contact-form input,
+.demo2-contact-form select,
+.demo2-contact-form textarea {
+  background: #ffffff;
+  border: 1px solid #dce3ec;
+  border-radius: 6px;
+  color: var(--loanlift-text-black);
+  min-height: 54px;
+  padding: 12px 14px;
+  width: 100%;
+}
+
+.demo2-contact-form select,
+.demo2-contact-form option {
+  color: var(--loanlift-primary-bg);
+}
+
+.demo2-contact-form textarea {
+  resize: vertical;
+}
+
+.demo2-full-field {
+  grid-column: 1 / -1;
+}
+
+.demo2-form-status {
+  color: var(--loanlift-text-gray);
+  margin: 18px 0;
+  min-height: 24px;
+}
+
+.demo2-form-status.success {
+  color: #137a45;
+}
+
+.demo2-form-status.error {
+  color: #b42318;
+}
+
+.demo2-contact-form .btn-primary {
+  background: var(--loanlift-primary-bg);
+  border-color: var(--loanlift-primary-bg);
+  color: #ffffff;
+  justify-content: center;
+  min-height: 52px;
+  opacity: 1;
+}
+
+.demo2-contact-form .btn-primary::after {
+  background: var(--loanlift-text-black);
+}
+
+.demo2-contact-form .btn-primary i {
+  color: #ffffff;
+}
+
+.demo2-contact-form .btn-primary:hover,
+.demo2-contact-form .btn-primary:hover i {
+  color: #ffffff;
+}
+
+.demo2-contact-form .btn-primary:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.demo2-footer-services ul {
+  display: grid;
+  gap: 14px;
+}
+
+.demo2-footer-services ul li a {
+  line-height: 1.35;
+}
+
+.demo2-footer-contact {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 26px;
+}
+
+.demo2-footer-contact .btn {
+  margin-top: 22px;
+}
+
+@media (max-width: 991px) {
+  .demo2-partner-slider:not(.slick-initialized) {
+    gap: 12px;
+  }
+
+  .demo2-partner-heading .heading-title {
+    font-size: 32px;
+  }
+
+  .demo2-testimonial-page {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .loanbridge-sticky-contact {
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+  }
+
+  .loanbridge-sticky-contact a {
+    border-radius: 8px;
+    flex: 1;
+  }
+
+  .demo2-partner-section {
+    padding: 58px 0;
+  }
+
+  .demo2-partner-slider:not(.slick-initialized) {
+    gap: 10px;
+  }
+
+  .demo2-template-page .demo2-partner-slider .slick-list {
+    margin: 0 -6px;
+  }
+
+  .demo2-template-page .demo2-partner-slider .slick-slide {
+    padding: 0 6px;
+  }
+
+  .demo2-template-page .demo2-partner-logo {
+    height: 92px;
+    margin: 0;
+    padding: 10px;
+  }
+
+  .demo2-template-page .demo2-partner-logo img {
+    height: 38px;
+    max-width: 120px;
+  }
+
+  .demo2-partner-heading .heading-title {
+    font-size: 28px;
+  }
+
+  .demo2-founder-section {
+    padding: 70px 0;
+  }
+
+  .demo2-founder-profile,
+  .demo2-founder-profile-reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .demo2-founder-profile-reverse .demo2-founder-profile-image,
+  .demo2-founder-profile-reverse .demo2-founder-profile-content {
+    order: initial;
+  }
+
+  .demo2-founder-profile-image {
+    min-height: 360px;
+  }
+
+  .demo2-founder-profile-content {
+    padding: 28px;
+  }
+
+  .demo2-founder-profile-content h3 {
+    font-size: 28px;
+  }
+
+  .demo2-founder-legacy {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+
+  .demo2-testimonial-section,
+  .demo2-contact-section {
+    padding: 70px 0;
+  }
+
+  .demo2-testimonial-page {
+    grid-template-columns: 1fr;
+  }
+
+  .demo2-testimonial-card {
+    min-height: 300px;
+    padding: 24px;
+  }
+
+  .demo2-testimonial-card blockquote {
+    font-size: 19px;
+  }
+
+  .demo2-contact-copy h2 {
+    font-size: 32px;
+  }
+
+  .demo2-contact-form {
+    padding: 24px;
+  }
+
+  .demo2-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
