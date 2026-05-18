@@ -134,7 +134,7 @@ export async function POST(request: Request) {
   });
 
   await transporter.sendMail({
-    from: `"LoanBridge Website" <${fromEmail}>`,
+    from: `"Sky Housing Loan Website" <${fromEmail}>`,
     replyTo: form.email,
     to: toEmail,
     subject: `Loan enquiry - ${form.purpose}`,
